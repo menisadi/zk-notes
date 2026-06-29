@@ -3,7 +3,7 @@ title: "UMAP: Uniform Manifold Approximation and Projection for Dimension Reduct
 authors: Leland McInnes, John Healy, James Melville
 year: 2020
 link: https://arxiv.org/abs/1802.03426
-tags: [paper, to-read, manifolds, learning, math]
+tags: [paper, to-read, manifolds, learning, math, dim-reduction]
 created: 2026-06-29
 ---
 
