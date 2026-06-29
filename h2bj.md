@@ -1,6 +1,9 @@
-# TIL: Online General Purpose Learning Algorithms
+---
+created: 2026-06-25
+---
+# Online General Purpose Learning Algorithms
 
-tags: #mab #ml #online #til
+tags: #mab #ml #online
 
 From what I understand, any learning algorithm can be used in the setting of MAB.
 The way to do so is by drawing bootstrap samples to create an ensemble.

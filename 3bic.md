@@ -1,6 +1,9 @@
+---
+created: 2026-06-28
+---
 # Word2Vec and BERT for Sites Embedding
 
-:word2vec:bert:embedding:ml
+tags: #word2vec #bert #embedding #ml
 
 For the task of embedding sites so we can measure their similarities.
 Turns out Word2Vec (which on this context is named item2vec) is considered better than attention based models like BERT and its variants.
