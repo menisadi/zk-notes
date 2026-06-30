@@ -52,6 +52,7 @@ template = "default.md"
 # A dictionary of variables you can use for any custom values when generating
 # new notes. They are accessible in templates with {{extra.<key>}}
 [extra]
+link = ""
 
 #key = "value"
 
