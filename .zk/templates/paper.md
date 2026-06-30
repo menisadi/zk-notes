@@ -9,29 +9,15 @@ created: {{format-date now "%Y-%m-%d"}}
 
 ## {{title}}
 
-> **Why:**
+### Notes
+<!-- thoughts while reading -->
 
-### TL;DR
-<!-- 1–2 sentences, fill after a first pass -->
-
-### Key contributions
-
--
-
-### Method
-<!-- the core mechanism / what's actually new -->
-
-### Results
-<!-- the numbers that matter, and on which benchmark -->
-
-### Limitations & open questions
-
--
+### Summary
+<!-- 2–4 sentences after you finish -->
 
 ### Connections
 <!-- [[wikilinks]] to related notes -->
 
--
+### Takeaways
 
-### Verdict
-<!-- cite? deep reread? skip? -->
+-
