@@ -1,5 +1,5 @@
 ---
-created: 2006-01-02
+created: 2026-07-30
 ---
 
 # Thomson Sampling - Main Ideas
